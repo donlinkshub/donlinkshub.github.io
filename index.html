@@ -530,7 +530,15 @@ function renderVideos() {
 
         const title = document.createElement("h3");
         title.textContent = video.title;
-
+        const password = document.createElement("div");
+        password.textContent = "CONTRASEÑA: 7788";
+        password.style.cssText = `
+            font-size: 17px;
+            font-weight: 900;
+            color: #a78bfa;
+            margin-bottom: 15px;
+            text-align: center;
+        `;
         // BOTÓN
 
         const link = document.createElement("a");
@@ -561,6 +569,7 @@ function renderVideos() {
         }
 
         info.appendChild(title);
+        info.appendChild(password);
         info.appendChild(link);
 
         card.appendChild(thumbnail);
