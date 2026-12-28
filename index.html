@@ -541,7 +541,10 @@ function renderVideos() {
         if (
             video.link &&
             video.link.startsWith("https://") &&
-            video.link.includes("linkvertise.com/") &&
+            (
+                video.link.includes("linkvertise.com/") ||
+                video.link.includes("link-center.net/")
+            ) &&
             !video.link.includes("TU-ENLACE")
         ) {
 
